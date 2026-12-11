@@ -437,7 +437,7 @@ function App() {
 
   <div className="hero-buttons">
     <a
-      href="https://www.linkedin.com/in/subiksha-devi-j"
+      href="https://www.linkedin.com/in/subiksha-devi-j/"
       target="_blank"
       rel="noreferrer"
       className="primary-btn"
